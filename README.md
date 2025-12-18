@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hello There 👋
+### A Bit About Me
+I'm currently a student of Cyber Security and Digital Forensics at Leeds Beckett University. I was introduced to programming through Python in high school before moving over learning C# in college getting an introduction to OOP. I've began to work with Java and hoping to develop this more as we take a moduel on this in coming semester.
 
+Always looking to develop new skills and meet like minded people so do feel free to drop me a line on [_j.ranson8372@student.leedsbeckett.ac.uk_]() if you are looking for someone to get involved on a project or if you have any queries.
 <!--
 **JMR-83/JMR-83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
